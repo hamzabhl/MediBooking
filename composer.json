@@ -1,0 +1,7 @@
+{
+    "require": {
+        "vlucas/phpdotenv": "^5.8",
+        "phpmailer/phpmailer": "^7.1",
+        "tecnickcom/tcpdf": "^7.0"
+    }
+}

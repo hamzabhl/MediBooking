@@ -1,0 +1,63 @@
+# ==========================================
+# MediBooking (PHP) — .gitignore
+# ==========================================
+
+# --- Composer Dependencies ---
+/vendor/
+composer.phar
+
+# --- Environment & Sensitive Config ---
+.env
+.env.local
+.env.*.local
+
+# --- Local Storage & Runtime Data ---
+/storage/*.json
+/storage/*.log
+/storage/cache/
+
+# Ignores uploaded files while allowing the folder structure to remain
+/uploads/*
+!/uploads/.gitkeep
+/certificats/*
+!/certificats/.gitkeep
+
+# --- Logs, Backups & Database Dumps ---
+*.log
+*.sql
+*.sql.gz
+*.bak
+*.tmp
+*.swp
+error_log
+php_errorlog
+
+# --- Node / Frontend Tooling (if ever added) ---
+/node_modules/
+npm-debug.log*
+
+# --- IDE & Editor Files ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# --- OS Generated Files ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
